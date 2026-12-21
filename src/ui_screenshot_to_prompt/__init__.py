@@ -14,6 +14,13 @@ from .config import (
     MIN_COMPONENT_HEIGHT,
     MAX_UI_COMPONENTS,
 )
+from .c_memory import (
+    C99_SOURCE,
+    C89_SOURCE,
+    ScreenshotMemory,
+    get_c_source,
+    save_c_sources,
+)
 
 __all__ = [
     'process_image',
@@ -32,4 +39,9 @@ __all__ = [
     'MIN_COMPONENT_WIDTH',
     'MIN_COMPONENT_HEIGHT',
     'MAX_UI_COMPONENTS',
+    'C99_SOURCE',
+    'C89_SOURCE',
+    'ScreenshotMemory',
+    'get_c_source',
+    'save_c_sources',
 ]
